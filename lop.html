@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sản phẩm lớp 10B1</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BACKGROUND */
+body{
+background-image:url("background.jpg");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+/* lớp phủ mờ */
+.overlay{
+background:rgba(255,255,255,0.75);
+min-height:100vh;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:#cfdede;
+}
+
+.logo a{
+text-decoration:none;
+font-size:26px;
+font-weight:bold;
+color:#4a7d7e;
+}
+
+.menu a{
+margin-left:30px;
+text-decoration:none;
+font-size:16px;
+color:#333;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#4a7d7e;
+}
+
+/* TIÊU ĐỀ */
+
+.header{
+text-align:center;
+padding:80px 20px 40px;
+}
+
+.header h1{
+font-size:42px;
+color:#4a7d7e;
+margin-top:20px;
+}
+
+.header p{
+background:rgba(0,0,0,0.5);
+display:inline-block;
+padding:10px 30px;
+color:white;
+border-radius:10px;
+}
+
+/* CARD */
+
+.container{
+width:1200px;
+max-width:95%;
+margin:auto;
+display:flex;
+gap:30px;
+justify-content:center;
+padding-bottom:40px;
+}
+
+.card{
+background:white;
+width:350px;
+border-radius:8px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+text-align:center;
+}
+
+.card-content h3{
+color:#4a7d7e;
+margin-bottom:10px;
+}
+
+.card-content p{
+color:#555;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+border:1px solid #4a7d7e;
+border-radius:5px;
+text-decoration:none;
+color:#4a7d7e;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#4a7d7e;
+color:white;
+}
+
+/* NÚT QUAY LẠI */
+
+.back-home{
+text-align:center;
+margin-bottom:40px;
+}
+
+.back-home a{
+text-decoration:none;
+font-size:18px;
+color:#4a7d7e;
+border:2px solid #4a7d7e;
+padding:10px 25px;
+border-radius:6px;
+transition:0.3s;
+}
+
+.back-home a:hover{
+background:#4a7d7e;
+color:white;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#cfdede;
+color:#333;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+<a href="index.html">SẢN PHẨM LỚP 10B1</a>
+</div>
+
+<div class="menu">
+<a href="index.html">Trang chủ</a>
+<a href="#">Lớp</a>
+<a href="#">Trường</a>
+<a href="#">Đoàn</a>
+</div>
+
+</nav>
+
+
+<div class="header">
+
+<p>Tuổi học trò rực rỡ</p>
+
+<h1>KỶ NIỆM ĐÁNG NHỚ</h1>
+
+</div>
+
+
+<div class="container">
+
+<div class="card">
+<img src="anh1.jpg">
+<div class="card-content">
+<h3>Thể thao</h3>
+<p>Những giờ phút cháy hết mình của lớp...</p>
+<a class="btn" href="thethao.html">Xem thêm</a>
+</div>
+</div>
+
+<div class="card">
+<img src="anh2.jpg">
+<div class="card-content">
+<h3>Những dịp đặc biệt</h3>
+<p>Những ngày kỷ niệm, sự kiện đáng nhớ của tập thể lớp.</p>
+<a class="btn" href="dipdacbiet.html">Xem thêm</a>
+</div>
+</div>
+
+<div class="card">
+<img src="anh3.jpg">
+<div class="card-content">
+<h3>Học tập</h3>
+<p>Những khoảnh khắc học tập sôi nổi của lớp.</p>
+<a class="btn" href="hoctap.html">Xem thêm</a>
+</div>
+</div>
+
+</div>
+
+
+<div class="back-home">
+<a href="index.html">⬅ Quay lại trang chính</a>
+</div>
+
+
+<footer>
+<p>© 2026 - Sản Phẩm Cuộc Thi Lớp 10B1.</p>
+</footer>
+
+</div>
+
+</body>
+</html>

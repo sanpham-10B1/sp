@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kho ảnh lớp 10B1</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+background-image:url("background.jpg");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+.overlay{
+background:rgba(255,255,255,0.8);
+min-height:100vh;
+padding-bottom:40px;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:#cfdede;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#4a7d7e;
+}
+
+.header{
+text-align:center;
+padding:50px 20px;
+}
+
+.header h1{
+color:#4a7d7e;
+font-size:40px;
+}
+
+.gallery{
+width:1200px;
+max-width:95%;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.gallery img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.lightbox{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+display:none;
+align-items:center;
+justify-content:center;
+}
+
+.lightbox img{
+max-width:90%;
+max-height:90%;
+border-radius:10px;
+}
+
+.back{
+text-align:center;
+margin-top:40px;
+}
+
+.back a{
+text-decoration:none;
+font-size:18px;
+color:#4a7d7e;
+border:2px solid #4a7d7e;
+padding:10px 25px;
+border-radius:6px;
+transition:0.3s;
+}
+
+.back a:hover{
+background:#4a7d7e;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<nav>
+<div class="logo">SẢN PHẦM LỚP 10B1</div>
+</nav>
+
+<div class="header">
+<h1>Kho ảnh kỷ niệm</h1>
+</div>
+
+<div class="gallery">
+
+<img src="thethao1.jpg">
+<img src="thethao2.jpg">
+<img src="thethao3.jpg">
+<img src="thethao4.jpg">
+<img src="thethao5.jpg">
+<img src="thethao6.jpg">
+<img src="thethao7.jpg">
+<img src="thethao8.jpg">
+
+</div>
+
+<div class="back">
+<a href="lop.html">⬅ Quay lại trang lớp</a>
+</div>
+
+</div>
+
+<div class="lightbox" id="lightbox">
+<img id="lightbox-img">
+</div>
+
+<script>
+
+const gallery = document.querySelectorAll(".gallery img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+
+gallery.forEach(img=>{
+img.onclick=()=>{
+lightbox.style.display="flex";
+lightboxImg.src=img.src;
+}
+})
+
+lightbox.onclick=()=>{
+lightbox.style.display="none";
+}
+
+</script>
+
+</body>
+</html>
